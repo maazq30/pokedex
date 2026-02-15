@@ -4,6 +4,25 @@
   --background: #ffffff;
   --foreground: #171717;
 }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+}
+
 
 @theme inline {
   --color-background: var(--background);
